@@ -8,3 +8,5 @@ leee@null ~> vos examine contrib.fcc-uls -c sipb.mit.edu | grep MaxQuota
 ```
 
 Our volume has been provided a roomy 10G quota, but the weekly database downloads total to a fat 2.5G. We don't have the space for that. Thankfully, Dropbox does!
+
+![](img/dropbox-quota.png)
